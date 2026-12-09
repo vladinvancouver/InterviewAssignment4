@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="Belus.Common/Belus.Common.csproj" />
+  <Project Path="Belus.DataAccess/Belus.DataAccess.csproj" />
+  <Project Path="Belus.Logging/Belus.Logging.csproj" />
+  <Project Path="InterviewAssignment4.Business/InterviewAssignment4.Business.csproj" Id="65648d4d-cc77-4483-9ea6-66748dd34a37" />
+  <Project Path="interviewassignment4.client/interviewassignment4.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="InterviewAssignment4.Common/InterviewAssignment4.Common.csproj" Id="9a642f30-8a08-45f0-855b-f15f59ecbaf7" />
+  <Project Path="InterviewAssignment4.DataAccess/InterviewAssignment4.DataAccess.csproj" Id="deb302ce-9b2a-40e4-b086-3894a71b0b35" />
+  <Project Path="InterviewAssignment4.DataTransfer/InterviewAssignment4.DataTransfer.csproj" Id="c8318683-4b81-4b6c-8c30-4022726d0a8e" />
+  <Project Path="InterviewAssignment4.Server/InterviewAssignment4.Server.csproj" />
+</Solution>

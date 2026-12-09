@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Belus.Common\Belus.Common.csproj" />
+    <ProjectReference Include="..\Belus.DataAccess\Belus.DataAccess.csproj" />
+    <ProjectReference Include="..\InterviewAssignment4.Common\InterviewAssignment4.Common.csproj" />
+    <ProjectReference Include="..\InterviewAssignment4.DataAccess\InterviewAssignment4.DataAccess.csproj" />
+    <ProjectReference Include="..\InterviewAssignment4.DataTransfer\InterviewAssignment4.DataTransfer.csproj" />
+  </ItemGroup>
+
+</Project>

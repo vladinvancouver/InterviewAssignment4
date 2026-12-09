@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Repositories\RoomRepository\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Belus.Common\Belus.Common.csproj" />
+    <ProjectReference Include="..\Belus.DataAccess\Belus.DataAccess.csproj" />
+    <ProjectReference Include="..\InterviewAssignment4.Common\InterviewAssignment4.Common.csproj" />
+  </ItemGroup>
+
+</Project>
